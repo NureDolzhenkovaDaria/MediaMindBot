@@ -1,0 +1,6 @@
+Flask==3.0.2
+pyTelegramBotAPI==4.16.1
+chromadb==0.4.24
+sentence-transformers==2.5.1
+python-dotenv==1.0.1
+requests==2.31.0
